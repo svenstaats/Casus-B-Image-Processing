@@ -22,7 +22,7 @@ def read_coordinates_from_txt(file_path: Path):
 
 def main():
     # dit ga ik later niet gebruiken maar de notebook
-    test_file = Path("Casus-B-Image-Processing/data/coords-idc.txt")
+    test_file = Path("./data/coords-idc.txt")
 
     c = read_coordinates_from_txt(test_file)
     print("Ingelzen coördinaten:", c)
