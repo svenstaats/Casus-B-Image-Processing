@@ -225,3 +225,12 @@ __marimo__/
 /idc_regular
 /complete_images
 /data
+
+# YOLO training runs, model weights, dataset & labels
+runs/
+**/runs/
+*.pt
+yolo_dataset/
+**/yolo_dataset/
+labels/
+**/labels/
